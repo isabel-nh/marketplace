@@ -10,6 +10,7 @@ Claude Code marketplace for the mods and plugins hosted at [github.com/isabel-nh
 /plugin install env-rejector@isabel-nh
 /plugin install git-aware-fs@isabel-nh
 /plugin install commitmsg-formatter@isabel-nh
+/plugin install unattended-stop@isabel-nh
 ```
 
 ## Plugins
@@ -20,6 +21,7 @@ Claude Code marketplace for the mods and plugins hosted at [github.com/isabel-nh
 | `env-rejector` | [claude-env-rejector](https://github.com/isabel-nh/claude-env-rejector) | Denies Read, Bash and Grep access to `.env` files and strips `.env` hits from Grep results. |
 | `git-aware-fs` | [claude-git-aware-fs](https://github.com/isabel-nh/claude-git-aware-fs) | Routes `rm` and `mv` of git-tracked paths through `git rm` and `git mv` so the index stays in sync. |
 | `commitmsg-formatter` | [claude-commitmsg-formatter](https://github.com/isabel-nh/claude-commitmsg-formatter) | Validates `git commit` messages: one leading gitmoji, 50-character subject, 72-column body, no colon prefix. |
+| `unattended-stop` | [claude-unattended-stop](https://github.com/isabel-nh/claude-unattended-stop) | Dismisses an unanswered `AskUserQuestion` dialog as "User failed to answer" after a time limit, with a countdown in the status line. |
 
 ## Adding a plugin
 

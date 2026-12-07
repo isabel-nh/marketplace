@@ -36,6 +36,14 @@
       "homepage": "https://github.com/isabel-nh/claude-commitmsg-formatter",
       "license": "MIT",
       "keywords": ["git", "commit", "gitmoji", "lint", "mod"]
+    },
+    {
+      "name": "unattended-stop",
+      "source": { "source": "url", "url": "https://github.com/isabel-nh/claude-unattended-stop.git" },
+      "description": "Dismisses an unanswered AskUserQuestion dialog as \"User failed to answer\" after a time limit, with a countdown in the status line.",
+      "homepage": "https://github.com/isabel-nh/claude-unattended-stop",
+      "license": "CC0-1.0",
+      "keywords": ["AskUserQuestion", "timeout", "unattended", "mod"]
     }
   ]
 }
